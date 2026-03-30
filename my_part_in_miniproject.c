@@ -300,7 +300,47 @@ void createAccount() {
 
     printf("Account created successfully!\n");
 }
+//Examples of what Code Does
+/* Example 1: Creating Account
 
-/*THIS IS THE PART OF CODE THAT I HAVE WRITTEN, I HAVE MENTIONED IN COMMENTS THAT WHICH CODE IS USED FOR WHICH PURPOSE AND WHAT IT DOES , I HOPE YOU LIKE IT 
+Input:
+
+Enter Account Number: 101
+Enter Name: Mitesh
+Set PIN: 1234
+
+Output:
+
+Account created successfully!
+Example 2: OTP Verification
+OTP Sent: 483921
+Enter OTP: 483921
+
+✔ Access granted
+
+Wrong OTP
+OTP Sent: 829341
+Enter OTP: 111111
+
+Output:
+
+Incorrect OTP!
+Example 3: Interest Calculation
+
+If balance = ₹10000
+
+Interest credited: 400
+
+New balance:
+
+₹10400
+Example 4: Debit Card Generated
+Card Number: 5123456789012345
+CVV: 456
+Expiry: 2032
+*/
+
+/*THIS IS THE PART OF CODE THAT I HAVE WRITTEN, I HAVE MENTIONED IN COMMENTS THAT
+WHICH CODE IS USED FOR WHICH PURPOSE AND WHAT IT DOES , I HOPE YOU LIKE IT 
 THANKYOU*/
 
